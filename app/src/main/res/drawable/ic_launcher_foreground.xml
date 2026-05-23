@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Base center shadow glow -->
+    <path
+        android:fillColor="#1A00E5FF"
+        android:pathData="M54,14 A40,40 0 1,1 53.9,14" />
+
+    <!-- Outer Cyan Ring -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M54,24 A30,30 0 1,1 53.9,24" />
+        
+    <!-- Inner Concentric Core Ring -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,39 A15,15 0 1,1 53.9,39" />
+        
+    <!-- Center Pulse Core Circle -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M54,46 A8,8 0 1,1 53.9,46" />
+
+    <!-- Power spokes / struts -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M54,24 L54,39 M54,69 L54,84 M24,54 L39,54 M69,54 L84,54 M32.8,32.8 L43.4,43.4 M64.6,64.6 L75.2,75.2 M32.8,75.2 L43.4,64.6 M64.6,43.4 L75.2,32.8" />
+            
+</vector>

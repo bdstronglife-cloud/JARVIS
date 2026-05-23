@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "JARVIS AI by AMIN AL NUR — Futuristic intelligent multilingual assistant with immersive chat, voice controls, Room database long-term memory, business tools and real-time Gemini integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
